@@ -1,1 +1,1 @@
-Welcome to the cs2-saysound-trix wiki!
+[SoSUserMessage簡易解説](https://github.com/spitice/cs2-saysound-trix/wiki/SoSUserMessage%E7%B0%A1%E6%98%93%E8%A7%A3%E8%AA%AC)
